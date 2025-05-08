@@ -9,13 +9,7 @@ Our project summary can be found:
 
 - as a notebook on `nbviewer`
 
-https://nbviewer.org/gist/YOUR-GH-USERNAME/????????????????????????/
-
-OR
-
-- as a website:
-
-https://moran-teaching.github.io/project-repo/????????????
+https://nbviewer.org/gist/varun-11i/3f60c633c17ea27c27f5273b56d2c513/group10-project_summary.ipynb
 
 ## Accessing data
 
