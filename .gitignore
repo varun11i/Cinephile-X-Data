@@ -1,5 +1,4 @@
 .Rproj.user
-.Rhistoryt
 .Rhistory
 /.quarto/
 /_*.local
@@ -205,3 +204,8 @@ Network Trash Folder
 Temporary Items
 .apdisk
 
+# Extra project cleanup
+__MACOSX/
+.ipynb_checkpoints/
+*.tmp
+*.bak
